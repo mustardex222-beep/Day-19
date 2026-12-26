@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mustardex — Digital Publishing &amp; Web Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#hero">Mustardex</a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <h1>Crafted Web Experiences &amp; Print Editions</h1>
+        <p class="hero-copy">
+          Semantic front-end builds, illustrated storybooks, and 2D &amp; 3D Animation.
+        </p>
+        <a class="btn btn-primary" href="#contact">Start a Project</a>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Core Services</h2>
+        <div class="card-row">
+          <article class="card">
+            <h3>Web Development</h3>
+            <p>Responsive HTML5 and CSS3 interfaces with accessible focus states and clean layout architecture.</p>
+          </article>
+          <article class="card">
+            <h3>Book Formatting</h3>
+            <p>Print-ready interiors and cover layouts for children's stories, workbooks, and guides.</p>
+          </article>
+          <article class="card">
+            <h3>Animation</h3>
+            <p>Frame by Frame 2D Amimation, 3D Modelling and Animation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Showcase Gallery</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/gallery-1.jpg" alt="Editorial book spread preview">
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-2.jpg" alt="Seamless textile pattern swatch">
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-3.jpg" alt="Responsive desktop and mobile UI mockup">
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-4.jpg" alt="Illustrated cover artwork detail">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Project Brief</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Mustardex. All rights reserved.</p>
+      <a href="#hero">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
